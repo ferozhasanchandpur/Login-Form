@@ -1,0 +1,41 @@
+body{
+    background-color:#2ECC71;
+}
+.login-box{
+    background: #ffffff;
+    width: 400px;
+    padding: 40px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 10% 0 0 30%;
+    box-shadow: 3px 4px 16px 3px;
+}
+.login-box input{
+    width: 90%;
+    display: block;
+    padding: 20px;
+    background:rgb(238, 231, 231);
+    margin-bottom: 20px;
+    outline: none;
+    border-style: none;
+    border-radius: 10px;
+    font-size: 17px;
+    box-shadow: 1px 1px 3px 1px;
+    text-shadow: 37px 19px 11px;
+}
+.login-box>.loginbtn{
+    background-color:#2ed151 ;
+    width: 100%;
+    border-radius: 10px;
+    color: #ffffff;
+    box-shadow: inset 3px 4px 11px -2px;
+}
+.reglink span{
+    color: rgb(180, 173, 173);
+}
+.reglink a{
+    color: #2ECC71;
+}
+.reglink{
+    text-align: center;
+}
